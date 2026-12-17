@@ -2,6 +2,7 @@ name: Publish to Docker Registry
 on:
   release:
     types: [released]
+  workflow_dispatch:  # allow manual triggers
 
 env:
   BASE_IMAGE_NAME: rmind/nxsearch-svc
